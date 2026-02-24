@@ -1,7 +1,6 @@
 # Hi, I'm Rachnicha 👋
 
 🎓 **Computer Engineering** | Kennesaw State University (B.S., July 2025)
-📍 Marietta, Georgia
 💡 Passionate about Embedded Systems, AI/ML, IoT, and Computer Science Education
 
 ---
