@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Rachnicha 👋
 
 🎓 **Computer Engineering** | Kennesaw State University (B.S., July 2025)
 📍 Marietta, Georgia
